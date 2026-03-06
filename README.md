@@ -15,12 +15,12 @@
 * 🎓 During my PhD (CANTHER, ONCOLille), I worked on DNA methylation and breast cancer 🎗 and developed the **ABSP** tool 🛠
 * 📦 Currently developing **muscadet**, an R package for detecting somatic copy number alterations from single-cell multiomics
 * 🙌🏻 Passionate about Bioinformatics 📊, Reproducibility ⚙️, and Open Science 🔓
-* 🌱 Outside the lab, I enjoy reading 📖, painting 🎨, flower gardening 🌸, and cooking 🍳
-* ✨ Fun Fact: I'm learning Korean! 안녕하세요! 🇰🇷
+* 🌱 Outside the lab, I enjoy reading 📖, painting 🎨, flower gardening 🌸, and knitting 🧶
 
 #### 📌 I work with
 
 ![R Programming](https://img.shields.io/badge/R_Programming-5A9CE7?style=flat-square&logo=r&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3D8BE4?style=flat-square&logo=github-actions&logoColor=white)
 ![R Shiny](https://img.shields.io/badge/R_Shiny-4876CA?style=flat-square&logo=r&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-7F75A4?style=flat-square&logo=markdown&logoColor=white)
@@ -36,25 +36,12 @@
 
 #### ⭐️ Main projects
 
-[![muscadet Card](https://github-readme-stats.vercel.app/api/pin?username=ICAGEN&repo=muscadet&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=151515)](https://github.com/ICAGEN/muscadet)
-[![ABSP Card](https://github-readme-stats.vercel.app/api/pin?username=ABSP-methylation-tool&repo=ABSP&title_color=fff&icon_color=f9f9f9&text_color=f9f9f9&bg_color=151515)](https://github.com/ABSP-methylation-tool/ABSP)
-
-<details>
-<summary>Github Stats</summary>
-
-![github stats](https://github-readme-stats.vercel.app/api?username=MarieDenoulet&show_icons=true&theme=onedark)
-
-</details>
+- **[ICAGEN/muscadet](https://github.com/ICAGEN/muscadet)**
+- **[ABSP-methylation-tool/ABSP](https://github.com/ABSP-methylation-tool/ABSP)**
 
 #### 📎 Key resources and communications
 
 [![muscadet poster](https://img.shields.io/badge/muscadet_poster-EF6F6A?style=for-the-badge&logo=hal&logoColor=fff)](https://hal.science/hal-05150254v1)
 [![ABSP publication](https://img.shields.io/badge/ABSP_Publication-64B5A1?style=for-the-badge&logo=expedia&logoColor=fff)](https://doi.org/10.1093/bioinformatics/btad008)
 [![PhD Thesis](https://img.shields.io/badge/PhD_Thesis-008080?style=for-the-badge&logo=hal&logoColor=fff)](https://theses.hal.science/tel-04762929v1)
-
-#### 📆 Upcoming events
-
-* [Single Cell Conference of Nantes: “Deciphering single cell interactions in health and disease”](https://nantescell.sciencesconf.org/): *muscadet* talk/poster - October 7 and 8, 2025 📍 Nantes, France
-* [Journées du GDR BIMMM - StatOmique](https://gdr-bimmm-2025.sciencesconf.org/): *muscadet* talk - November 25, 2025 📍 Nantes, France 
-* [GT MERIT Webinar](https://merit.cnrs.fr/gt-single-cell-et-transcriptomique-spatiale/): *muscadet* demo - to be planned (early 2026) 📍 Online
 
