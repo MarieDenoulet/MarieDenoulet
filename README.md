@@ -9,12 +9,13 @@
 
 ### Hey! Nice to see you <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="2%">
 
-* 🌻 I'm Marie, PostDoc at [CRCI²NA](https://crci2na.univ-nantes.fr/en/research/team-8) in <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> Nantes, France
+* 🌻 I'm Marie, PostDoc at [CR2TI](https://cr2ti.univ-nantes.fr/research/team-3) in <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> Nantes, France
 * 🔬 Biologist by training, programmer by passion 💻
 * 🧬 Specialized in (epi)genomics and cancer research
 * 🎓 During my PhD (CANTHER, ONCOLille), I worked on DNA methylation and breast cancer 🎗 and developed the **ABSP** tool 🛠
-* 📦 Currently developing **muscadet**, an R package for detecting somatic copy number alterations from single-cell multiomics
-* 🙌🏻 Passionate about Bioinformatics 📊, Reproducibility ⚙️, and Open Science 🔓
+* 📦 While working at [CRCI²NA](https://crci2na.univ-nantes.fr/en/research/team-8) I developped **muscadet**, an R package for detecting somatic copy number alterations from single-cell multiomics data
+* 🧩 I'm currently working on a multiomics project applied to kidney transplantation, integrating genomic, epigenomic and transcriptomic data to better understand chronic graft rejection
+* 🙌🏻 Passionate about Dataviz 📊, Reproducibility ⚙️, and Open Science 🔓
 * 🌱 Outside the lab, I enjoy reading 📖, painting 🎨, flower gardening 🌸, and knitting 🧶
 
 #### 📌 I work with
@@ -30,6 +31,7 @@
 ![GitLab](https://img.shields.io/badge/GitLab-DF7B4A?style=flat-square&logo=gitlab&logoColor=fff)
 ![Reveal.js](https://img.shields.io/badge/Reveal.js-F1E681?style=flat-square&logo=revealdotjs&logoColor=fff)
 ![Bash](https://img.shields.io/badge/Bash-8BB579?style=flat-square&logo=gnubash&logoColor=white)
+![Conda](https://img.shields.io/badge/Conda-609A54?style=flat-square&logo=anaconda&logoColor=white)
 ![Snakemake](https://img.shields.io/badge/Snakemake-419277?style=flat-square&logo=python&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=fff)
 ![Quarto](https://img.shields.io/badge/Quarto-39729E?style=flat-square&logo=quarto&logoColor=fff)
